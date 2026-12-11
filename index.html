@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myPortfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="browser">
+    <nav class="navbar">
+    <div class="logo">myPortfolio</div>
+    <div class="nav-links">
+        <a href="#home">home</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">about as</a>
+    </div>
+</nav>    
+<!-- Hero Section--> 
+<section class="hero" id="home">
+    <div class="profile-icon">
+        <!--<div class="head"></div>
+        <div class="body"></div>-->
+        <img src="images\profil.jpg">
+        </div>
+<div class="herro-text">
+    <h1>สวัสดี! ยินดีต้อนรับ</h1>
+    <p>ฉันกำลังเรียนเขียนเว็บ</p>
+    <p>เเละนี่คือพอร์ตโพลิโอของฉัน</p>
+  </div>
+</section>
+
+<!--Projects Section-->
+        <section  class="projects">
+            <h1>ผลงานของฉัน</h1>
+            <div class="project-container">
+                <div class="project-card">
+                    <div class="project-image project-one">Project1</div>
+                    <div class="description">
+                        <span class="line line-long"></span>
+                        <span class="line line-short"></span>
+                    </div>
+                </div>
+           
+                <div class="project-card">
+                    <div class="project-image project-two">Project2</div>
+                    <div class="description">
+                        <span class="line line-long"></span>
+                        <span class="line line-short"></span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image project-three">Project3</div>
+                    <div class="description">
+                        <span class="line line-long"></span>
+                        <span class="line line-short"></span>
+                    </div>
+                </div>
+           
+               
+            </div>
+        </section>
+
+        <!--Contact Section-->
+        <section class="contact" id="contact">
+            <div class="contact-text">
+                <h2>ติดต่อฉัน</h2>
+                <p>คุณสามารถติดต่อฉันได้ที่</p>
+            </div>
+            <form class="contact-form" onsubmit="sendMessage(Event)">
+                <input type="text" placeholder="ชื่อของคุณ" required>
+                <textarea id="message" placeholder="ข้อความของคุณ" required></textarea>
+                <button type="submit">ส่งข้อความ</button>
+            </form>
+        </section>
